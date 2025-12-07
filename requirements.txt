@@ -1,0 +1,5 @@
+agentpy
+numpy
+matplotlib
+ipython
+seaborn
